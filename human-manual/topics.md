@@ -6,7 +6,7 @@
 - [x] EP.03 인간에게 급여를 지급했는데 왜 여전히 불행합니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/-fWNC6Bkov4)
 - [x] EP.04 인간은 왜 이불 밖으로 나오기를 거부합니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/jzVIrtzOwtA)
 - [x] EP.05 인간은 왜 할 일을 마지막 날까지 미룹니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/9Qfav9Lpl_8)
-- [x] EP.06 인간은 왜 배가 고프면 화를 냅니까? (업로드 대기)
+- [x] EP.06 인간은 왜 배가 고프면 화를 냅니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/leEu7QEJV4w)
 - [ ] 인간은 왜 아무것도 안 했는데 피곤합니까?
 - [ ] 인간은 왜 '5분만 더'를 외치고 30분을 잡니까?
 - [ ] 인간은 왜 새벽에 보낸 메시지를 아침에 후회합니까?
