@@ -487,6 +487,21 @@ def icon(name, x, y, s=1.0, **_):
         for i in range(3):
             for j in range(3):
                 g.append(blob(-30 + j * 30, -5 + i * 22, 5, 5, INK, 0, 6, .5))
+    elif name == "snack":  # 과자 봉지
+        g.append(shape("M-45,-55 L45,-55 L50,55 L-50,55 Z", "#ffb347", 5))
+        g.append(line([(-45, -40), (45, -40)], 3)); g.append(line([(-50, 40), (50, 40)], 3))
+        g.append(blob(0, 2, 26, 22, "#fff3c4", 4, 8)); g.append(text(0, 12, "칩", 26))
+    elif name == "bowl":  # 라면 그릇
+        g.append(shape("M-65,-10 L65,-10 C60,45 -60,45 -65,-10 Z", "#ff9f6e", 5))
+        g.append(shape("M-50,-12 C-30,-28 -10,-4 10,-20 C25,-30 40,-10 52,-14", "none", 4, "#e0b040"))
+        for dx in (-25, 0, 25):
+            g.append(shape(f"M{dx},-30 C{dx-10},-45 {dx+10},-55 {dx},-70", "none", 3))
+    elif name == "anger":  # 빡침 마크(💢)
+        for a in (45, 135, 225, 315):
+            a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
+            p1 = (36 * math.cos(a1), 36 * math.sin(a1)); p2 = (36 * math.cos(a2), 36 * math.sin(a2))
+            c = (4 * math.cos(ra), 4 * math.sin(ra))
+            g.append(shape(f"M{p1[0]:.1f},{p1[1]:.1f} Q{c[0]:.1f},{c[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}", "none", 10, "#e5383b"))
     g.append("</g>")
     return "".join(g)
 

@@ -1,0 +1,144 @@
+{
+  "ep": 6,
+  "title": "인간은 왜 배가 고프면\n화를 냅니까?",
+  "next": "인간은 왜 아무것도 안 했는데\n피곤합니까?",
+  "slides": [
+    {
+      "type": "cover",
+      "hook": "인간은 왜 배고프면\n와이파이에 화를 냅니까?",
+      "elements": [
+        {"type": "human", "x": 660, "y": 1150, "s": 0.95, "pose": "stand", "eyes": "shock", "hold": "phone"},
+        {"type": "alien", "x": 200, "y": 1170, "s": 0.7, "mood": "calm", "hold": "clipboard"},
+        {"type": "shout", "x": 710, "y": 570, "text": "왜 안 돼!!!"},
+        {"type": "icon", "name": "anger", "x": 860, "y": 720, "s": 1.2},
+        {"type": "bubble", "x": 220, "y": 560, "w": 300, "text": "와이파이 정상.\n마지막 식사:\n7시간 전.", "tail": [200, 800]}
+      ]
+    },
+    {
+      "type": "comic",
+      "label": "관찰일지 DAY 83 · 오후 1시 50분",
+      "elements": [
+        {"type": "human", "x": 660, "y": 1160, "s": 0.95, "pose": "sit", "eyes": "blank", "hold": "phone"},
+        {"type": "alien", "x": 200, "y": 1160, "s": 0.72, "mood": "calm", "hold": "clipboard"},
+        {"type": "bubble", "x": 330, "y": 310, "w": 460, "text": "보호자 보고:\n인간, 점심 생략.\n마지막 식사 7시간 전.", "kind": "narr"},
+        {"type": "bubble", "x": 700, "y": 560, "w": 440, "text": "괜찮아~\n나 배 하나도 안 고파.", "tail": [680, 740]}
+      ],
+      "caption": "인간은 공복을 부인했다."
+    },
+    {
+      "type": "comic",
+      "label": "관찰일지 DAY 83 · 오후 2시 13분",
+      "elements": [
+        {"type": "human", "x": 680, "y": 1160, "s": 0.95, "pose": "stand", "eyes": "shock", "hold": "phone"},
+        {"type": "alien", "x": 200, "y": 1160, "s": 0.72, "mood": "calm", "hold": "clipboard"},
+        {"type": "shout", "x": 640, "y": 300, "text": "왜 안 돼!!!"},
+        {"type": "bubble", "x": 700, "y": 560, "w": 440, "text": "와이파이까지\n날 싫어해!!", "tail": [690, 700]},
+        {"type": "bubble", "x": 250, "y": 560, "w": 320, "text": "신호 세기:\n만점입니다.", "tail": [220, 800]},
+        {"type": "icon", "name": "anger", "x": 880, "y": 760, "s": 1.0}
+      ]
+    },
+    {
+      "type": "comic",
+      "label": "관찰일지 DAY 83 · 오후 2시 20분",
+      "elements": [
+        {"type": "alien", "x": 300, "y": 1170, "s": 1.0, "mood": "confused", "hold": "none"},
+        {"type": "human", "x": 760, "y": 1170, "s": 0.8, "pose": "sit", "eyes": "happy", "hold": "bowl"},
+        {"type": "bubble", "x": 540, "y": 370, "w": 780, "text": "인간에게 라면을 급여했다.\n3분 후 인간: \"쿠루 사랑해~\"\n\n...분노의 출처는 와이파이가\n아니라 위장이었습니까?", "tail": [300, 690]}
+      ],
+      "caption": "보호자는 다시 설명서를 펼쳤다."
+    },
+    {
+      "type": "manual",
+      "page": 1,
+      "heading": "배고프면 기분이 진짜 나빠진다",
+      "body": "64명이 3주 동안 하루 5번\n배고픔과 기분을 기록했다.\n\n더 배고플수록\n화와 짜증은 늘고\n즐거움은 줄었다.\n(Swami 외, 2022)",
+      "doodle": [
+        {"type": "icon", "name": "battery", "x": 210, "y": 840, "s": 1.0},
+        {"type": "box", "x": 210, "y": 960, "w": 200, "h": 60, "text": "배고픔 ↑", "fill": "#fff3c4", "size": 28},
+        {"type": "arrow", "x1": 330, "y1": 880, "x2": 520, "y2": 880},
+        {"type": "human", "x": 650, "y": 1000, "s": 0.48, "pose": "slump", "eyes": "sad", "hold": "none"},
+        {"type": "icon", "name": "anger", "x": 790, "y": 790, "s": 0.8},
+        {"type": "label", "x": 790, "y": 880, "text": "짜증 ↑", "size": 28}
+      ],
+      "note": "밥 0%\n= 짜증 100%"
+    },
+    {
+      "type": "manual",
+      "page": 2,
+      "heading": "배고픈 불쾌감을 남 탓으로 읽는다",
+      "body": "배고픈 사람은 기분 나쁜\n사진을 본 뒤에만\n애매한 그림을 더 나쁘게 봤다.\n\n몸의 불쾌감이\n주변 상황에 덧붙는 셈.\n(MacCormack & Lindquist, 2018)",
+      "doodle": [
+        {"type": "icon", "name": "rain", "x": 210, "y": 810, "s": 0.8},
+        {"type": "box", "x": 210, "y": 960, "w": 220, "h": 60, "text": "공복 + 짜증 상황", "fill": "#e3e3e3", "size": 26},
+        {"type": "arrow", "x1": 340, "y1": 880, "x2": 540, "y2": 880},
+        {"type": "icon", "name": "phone", "x": 690, "y": 830, "s": 0.8},
+        {"type": "box", "x": 690, "y": 960, "w": 220, "h": 60, "text": "와이파이 탓!", "fill": "#ffc9c9", "size": 28}
+      ],
+      "note": "범인은\n위장입니다"
+    },
+    {
+      "type": "manual",
+      "page": 3,
+      "heading": "배고픈 줄 모를 때 더 터진다",
+      "body": "배고픈 채로 컴퓨터가 멈추고\n탓까지 들은 사람은\n더 불쾌해하고 상대를 박하게 봤다.\n하지만 먼저 감정을 돌아본\n사람은 그렇지 않았다.\n(MacCormack & Lindquist, 2018)",
+      "doodle": [
+        {"type": "brain", "x": 220, "y": 850, "r": 70, "face": "evil"},
+        {"type": "box", "x": 220, "y": 980, "w": 220, "h": 56, "text": "모르면: 폭발", "fill": "#ffc9c9", "size": 26},
+        {"type": "arrow", "x1": 340, "y1": 870, "x2": 540, "y2": 870},
+        {"type": "label", "x": 440, "y": 830, "text": "알아차림", "size": 28},
+        {"type": "brain", "x": 690, "y": 850, "r": 70, "face": "calm"},
+        {"type": "box", "x": 690, "y": 980, "w": 220, "h": 56, "text": "알면: 진정", "fill": "#d6f5e3", "size": 26}
+      ],
+      "note": "이름 붙이면\n덜 문다"
+    },
+    {
+      "type": "solution",
+      "heading": "보호자용 처방전",
+      "body": "화가 나면 먼저 묻는다.\n\"지금 배고픈가?\"\n감정을 먼저 돌아본 배고픈 사람은\n짜증이 덜 커졌다.\n(MacCormack & Lindquist, 2018)\n\n예: 간식 먼저, 중요한 대화는 나중.",
+      "elements": [
+        {"type": "alien", "x": 290, "y": 1130, "s": 0.7, "mood": "proud", "hold": "book"},
+        {"type": "human", "x": 720, "y": 1110, "s": 0.72, "pose": "sit", "eyes": "happy", "hold": "snack"}
+      ]
+    },
+    {
+      "type": "ending",
+      "log": "관찰 결론:\n인간의 분노 일부는\n위장에서 출고된다.",
+      "elements": [
+        {"type": "alien", "x": 540, "y": 910, "s": 1.0, "mood": "love", "hold": "clipboard"}
+      ]
+    }
+  ],
+  "reels": [
+    {"slide": 2, "top": "점심 거른 인간:\n\"나 배 하나도 안 고파~\"", "dur": 2.8, "zoom": [1.0, 1.1], "focus": [0.55, 0.55]},
+    {"slide": 3, "top": "23분 뒤...", "dur": 2.6, "zoom": [1.12, 1.0], "focus": [0.55, 0.5], "shake": true, "sfx": "thump"},
+    {"slide": 4, "top": "외계인 보호자도\n이해 못 한 '라면 효과'", "dur": 2.8, "zoom": [1.0, 1.12], "focus": [0.5, 0.45]},
+    {"card": "이유 ①\n배고프면 기분이\n진짜 나빠진다", "sub": "배고플수록 화·짜증↑ 즐거움↓",
+     "doodle": [
+        {"type": "icon", "name": "battery", "x": 269, "y": 840, "s": 1.0},
+        {"type": "box", "x": 269, "y": 960, "w": 180, "h": 60, "text": "배고픔 ↑", "fill": "#fff3c4", "size": 28},
+        {"type": "arrow", "x1": 368, "y1": 880, "x2": 530, "y2": 880},
+        {"type": "human", "x": 640, "y": 1000, "s": 0.48, "pose": "slump", "eyes": "sad", "hold": "none"},
+        {"type": "icon", "name": "anger", "x": 790, "y": 790, "s": 0.8},
+        {"type": "label", "x": 790, "y": 880, "text": "짜증 ↑", "size": 28}
+     ], "label": "설명서", "dur": 3.6},
+    {"card": "이유 ②\n배고픈 불쾌감을\n남 탓으로 읽는다", "sub": "몸의 불쾌감이 상황에 덧붙어요",
+     "doodle": [
+        {"type": "icon", "name": "rain", "x": 269, "y": 810, "s": 0.8},
+        {"type": "box", "x": 269, "y": 960, "w": 200, "h": 60, "text": "공복 + 짜증 상황", "fill": "#e3e3e3", "size": 24},
+        {"type": "arrow", "x1": 380, "y1": 880, "x2": 556, "y2": 880},
+        {"type": "icon", "name": "phone", "x": 690, "y": 830, "s": 0.8},
+        {"type": "box", "x": 690, "y": 960, "w": 200, "h": 60, "text": "와이파이 탓!", "fill": "#ffc9c9", "size": 28}
+     ], "label": "설명서", "dur": 3.4},
+    {"card": "이유 ③\n배고픈 줄 모를 때\n더 터진다", "sub": "감정을 먼저 돌아보면 덜 짜증 나요",
+     "doodle": [
+        {"type": "brain", "x": 280, "y": 850, "r": 70, "face": "evil"},
+        {"type": "box", "x": 280, "y": 980, "w": 200, "h": 56, "text": "모르면: 폭발", "fill": "#ffc9c9", "size": 26},
+        {"type": "arrow", "x1": 390, "y1": 870, "x2": 560, "y2": 870},
+        {"type": "label", "x": 475, "y": 830, "text": "알아차림", "size": 28},
+        {"type": "brain", "x": 680, "y": 850, "r": 70, "face": "calm"},
+        {"type": "box", "x": 680, "y": 980, "w": 200, "h": 56, "text": "알면: 진정", "fill": "#d6f5e3", "size": 26}
+     ], "label": "설명서", "dur": 3.4},
+    {"slide": 8, "top": "처방전: 화나면 먼저\n\"지금 배고픈가?\"", "dur": 3.4, "zoom": [1.0, 1.08], "focus": [0.5, 0.4]},
+    {"end": true, "dur": 3.2}
+  ]
+}
