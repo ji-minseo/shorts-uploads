@@ -8,7 +8,7 @@
 - [x] EP.05 인간은 왜 할 일을 마지막 날까지 미룹니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/9Qfav9Lpl_8)
 - [x] EP.06 인간은 왜 배가 고프면 화를 냅니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/leEu7QEJV4w)
 - [x] EP.07 인간은 왜 아무것도 안 했는데 피곤합니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/KCWOSrps2zM)
-- [x] EP.08 인간은 왜 '5분만 더'를 외치고 30분을 잡니까? (업로드 대기)
+- [x] EP.08 인간은 왜 '5분만 더'를 외치고 30분을 잡니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/K_2ObbCI8RA)
 - [ ] 인간은 왜 새벽에 보낸 메시지를 아침에 후회합니까?
 - [ ] 인간은 왜 숏폼 영상을 멈추지 못합니까?
 - [ ] 인간은 왜 월요일을 증오합니까?
