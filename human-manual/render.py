@@ -496,6 +496,17 @@ def icon(name, x, y, s=1.0, **_):
         g.append(shape("M-50,-12 C-30,-28 -10,-4 10,-20 C25,-30 40,-10 52,-14", "none", 4, "#e0b040"))
         for dx in (-25, 0, 25):
             g.append(shape(f"M{dx},-30 C{dx-10},-45 {dx+10},-55 {dx},-70", "none", 3))
+    elif name == "moon":  # 초승달
+        g.append(shape("M25,-43 A50,50 0 1,0 25,43 A50,50 0 0,1 25,-43 Z", YELLOW, 5))
+    elif name == "sun":  # 해
+        for a in range(0, 360, 45):
+            ra = math.radians(a); g.append(line([(52 * math.cos(ra), 52 * math.sin(ra)), (74 * math.cos(ra), 74 * math.sin(ra))], 5))
+        g.append(blob(0, 0, 40, 40, "#ffb347", 5, 12))
+    elif name == "letter":  # 장문 메시지 말풍선
+        g.append(wrect(-55, -70, 110, 130, "#d9f0ff", 5))
+        g.append(shape("M-30,60 L-40,85 L-5,60", "#d9f0ff", 5))
+        for i, w_ in enumerate((80, 70, 80, 55, 75, 40)):
+            g.append(line([(-40, -50 + i * 19), (-40 + w_, -50 + i * 19)], 4))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
