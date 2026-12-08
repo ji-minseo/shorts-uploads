@@ -10,7 +10,7 @@
 - [x] EP.07 인간은 왜 아무것도 안 했는데 피곤합니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/KCWOSrps2zM)
 - [x] EP.08 인간은 왜 '5분만 더'를 외치고 30분을 잡니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/K_2ObbCI8RA)
 - [x] EP.09 인간은 왜 새벽에 보낸 메시지를 아침에 후회합니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/8hZi5G6SYmU)
-- [x] EP.10 인간은 왜 숏폼 영상을 멈추지 못합니까? (업로드 대기)
+- [x] EP.10 인간은 왜 숏폼 영상을 멈추지 못합니까? (인스타 게시 완료, 유튜브 https://youtube.com/shorts/_vZnTRrON1Y)
 - [x] EP.11 인간은 왜 월요일을 증오합니까? (업로드 대기)
 - [ ] 인간은 왜 남의 떡을 더 크게 봅니까?
 - [ ] 인간은 왜 한정판이라는 말에 약합니까?
