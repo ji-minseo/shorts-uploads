@@ -507,6 +507,12 @@ def icon(name, x, y, s=1.0, **_):
         g.append(shape("M-30,60 L-40,85 L-5,60", "#d9f0ff", 5))
         for i, w_ in enumerate((80, 70, 80, 55, 75, 40)):
             g.append(line([(-40, -50 + i * 19), (-40 + w_, -50 + i * 19)], 4))
+    elif name == "car":  # 자동차 (옆모습)
+        g.append(shape("M-75,15 L-75,-12 L-45,-18 L-25,-48 L30,-48 L50,-18 L75,-12 L75,15 Z", "#7ec8e3", 5))
+        g.append(shape("M-18,-40 L-35,-18 L-2,-18 L-2,-40 Z", "#d9f0ff", 4))
+        g.append(shape("M8,-40 L8,-18 L40,-18 L26,-40 Z", "#d9f0ff", 4))
+        g.append(blob(-42, 18, 17, 17, INK, 4, 8)); g.append(blob(42, 18, 17, 17, INK, 4, 8))
+        g.append(blob(-42, 18, 7, 7, "white", 0, 6)); g.append(blob(42, 18, 7, 7, "white", 0, 6))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
