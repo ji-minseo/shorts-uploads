@@ -513,6 +513,10 @@ def icon(name, x, y, s=1.0, **_):
         g.append(shape("M8,-40 L8,-18 L40,-18 L26,-40 Z", "#d9f0ff", 4))
         g.append(blob(-42, 18, 17, 17, INK, 4, 8)); g.append(blob(42, 18, 17, 17, INK, 4, 8))
         g.append(blob(-42, 18, 7, 7, "white", 0, 6)); g.append(blob(42, 18, 7, 7, "white", 0, 6))
+    elif name == "tag":  # '한정' 가격표
+        g.append(shape("M-70,-38 L35,-38 L72,0 L35,38 L-70,38 Z", "#ff7a7a", 5))
+        g.append(blob(42, 0, 9, 9, "white", 4, 8))
+        g.append(text(-16, 13, "한정", 34))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
