@@ -517,6 +517,16 @@ def icon(name, x, y, s=1.0, **_):
         g.append(shape("M-70,-38 L35,-38 L72,0 L35,38 L-70,38 Z", "#ff7a7a", 5))
         g.append(blob(42, 0, 9, 9, "white", 4, 8))
         g.append(text(-16, 13, "한정", 34))
+    elif name == "planner":  # 알록달록 계획표 (빈 체크박스)
+        g.append(wrect(-55, -70, 110, 140, "#fff6d6", 5))
+        for i in range(4):
+            g.append(blob(-55, -50 + i * 33, 7, 7, "white", 4, 6, .5))
+        for i, (w_, col) in enumerate(((60, "#ff9fc0"), (50, "#9fd8ff"), (58, "#b8e6b0"))):
+            cy = -38 + i * 36
+            g.append(wrect(-38, cy - 9, 18, 18, "white", 4, 1.2))
+            g.append(line([(-12, cy), (-12 + w_, cy)], 12, col, 1))
+            g.append(line([(-12, cy), (-12 + w_ - 8, cy)], 3))
+        g.append(icon("star", 38, -60, 0.45))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
