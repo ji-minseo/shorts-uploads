@@ -527,6 +527,22 @@ def icon(name, x, y, s=1.0, **_):
             g.append(line([(-12, cy), (-12 + w_, cy)], 12, col, 1))
             g.append(line([(-12, cy), (-12 + w_ - 8, cy)], 3))
         g.append(icon("star", 38, -60, 0.45))
+    elif name in ("fridge", "fridge_open"):  # 냉장고 (닫힘 / 열림: 불 켜진 텅 빈 내부)
+        if name == "fridge":
+            g.append(wrect(-100, -160, 200, 320, "#eef6f8", 5))
+            g.append(line([(-100, -60), (100, -60)], 5))
+            g.append(line([(70, -130), (70, -85)], 7)); g.append(line([(70, -30), (70, 40)], 7))
+        else:
+            for a in (-150, -120, -90, -60, -30):
+                ra = math.radians(a); g.append(line([(-40 + 150 * math.cos(ra), -40 + 150 * math.sin(ra)), (-40 + 185 * math.cos(ra), -40 + 185 * math.sin(ra))], 4, "#e0b040"))
+            g.append(wrect(-100, -160, 200, 320, "#eef6f8", 5))
+            g.append(wrect(-82, -142, 164, 284, "#fff6c2", 4))
+            g.append(line([(-82, -60), (82, -60)], 4)); g.append(line([(-82, 35), (82, 35)], 4))
+            g.append(wrect(-55, -100, 36, 40, "#ffb3c7", 4))          # 외로운 잼 병
+            g.append(wrect(30, -10, 22, 45, "#bfe3ff", 4))            # 물병 하나
+            g.append(blob(-20, 112, 16, 20, "white", 4, 8))           # 달걀 하나
+            g.append(shape("M100,-160 L168,-190 L168,190 L100,160 Z", "#dfeef2", 5))
+            g.append(line([(150, -40), (150, 30)], 7))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
