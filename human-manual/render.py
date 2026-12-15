@@ -543,6 +543,17 @@ def icon(name, x, y, s=1.0, **_):
             g.append(blob(-20, 112, 16, 20, "white", 4, 8))           # 달걀 하나
             g.append(shape("M100,-160 L168,-190 L168,190 L100,160 Z", "#dfeef2", 5))
             g.append(line([(150, -40), (150, 30)], 7))
+    elif name == "door":  # 열린 방문 (높이 ≈ 410, 중심 기준)
+        g.append(wrect(-95, -205, 190, 410, "#c99a6b", 5))
+        g.append(wrect(-75, -185, 150, 390, "#5a5470", 4))
+        g.append(shape("M75,-185 L135,-215 L135,225 L75,205 Z", "#e8c79a", 5))
+        g.append(blob(118, 15, 9, 9, "#ffd45c", 4, 8))
+    elif name == "scissors":  # 가위
+        g.append(shape("M-28,-16 L72,14 L66,22 L-30,-4 Z", "#d0d6dc", 5))
+        g.append(shape("M-28,16 L72,-14 L66,-22 L-30,4 Z", "#d0d6dc", 5))
+        g.append(blob(-52, -24, 22, 18, "#ff7a9a", 5, 8)); g.append(blob(-52, -24, 9, 7, "white", 3, 6))
+        g.append(blob(-52, 24, 22, 18, "#ff7a9a", 5, 8)); g.append(blob(-52, 24, 9, 7, "white", 3, 6))
+        g.append(blob(8, 0, 6, 6, INK, 0, 6, .5))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
