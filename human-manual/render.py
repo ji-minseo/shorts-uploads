@@ -554,6 +554,20 @@ def icon(name, x, y, s=1.0, **_):
         g.append(blob(-52, -24, 22, 18, "#ff7a9a", 5, 8)); g.append(blob(-52, -24, 9, 7, "white", 3, 6))
         g.append(blob(-52, 24, 22, 18, "#ff7a9a", 5, 8)); g.append(blob(-52, 24, 9, 7, "white", 3, 6))
         g.append(blob(8, 0, 6, 6, INK, 0, 6, .5))
+    elif name == "shower":  # 샤워기 헤드 + 물줄기 (폭 ≈ 170, 높이 ≈ 230, 중심 기준)
+        g.append(shape("M85,-115 L10,-115 L10,-80", "none", 14, INK))
+        g.append(shape("M85,-115 L10,-115 L10,-80", "none", 7, "#d0d6dc"))
+        g.append(shape("M-55,-30 L55,-30 L28,-82 L-28,-82 Z", "#d0d6dc", 5))
+        for dx in (-40, -20, 0, 20, 40):
+            for k, dy in enumerate((-5, 40, 85)):
+                ox = dx * (1 + k * 0.35)
+                g.append(line([(ox, dy), (ox * 1.08, dy + 22)], 5, "#5b9bd5"))
+    elif name == "bulb":  # 아이디어 전구
+        for a in range(-160, 1, 40):
+            ra = math.radians(a); g.append(line([(62 * math.cos(ra), -15 + 62 * math.sin(ra)), (85 * math.cos(ra), -15 + 85 * math.sin(ra))], 5))
+        g.append(blob(0, -15, 42, 44, YELLOW, 5, 12))
+        g.append(wrect(-20, 26, 40, 30, "#b0b6bc", 4))
+        g.append(line([(-20, 38), (20, 38)], 3))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
