@@ -576,6 +576,18 @@ def icon(name, x, y, s=1.0, **_):
         g.append(blob(0, 40, 17, 21, "#5a2e2e", 4, 10))
         g.append(blob(0, 51, 9, 6, "#ff8fa3", 0, 8, .5))
         g.append(blob(58, 2, 7, 11, "#8fd0ff", 3, 8))
+    elif name == "cake":  # 딸기 생크림 케이크 (폭 ≈ 130, 높이 ≈ 115, 중심 기준)
+        g.append(wrect(-62, -22, 124, 64, "#ffe0b3", 5))
+        g.append(line([(-60, 12), (60, 12)], 9, "#ff9fc0", 1))
+        g.append(shape("M-64,-22 C-52,-6 -42,-30 -26,-12 C-12,-30 4,-6 20,-14 C34,-30 46,-6 64,-22 L64,-36 L-64,-36 Z", "white", 5))
+        for cx in (-32, 0, 32):
+            g.append(blob(cx, -50, 14, 13, "#ff5a6e", 4, 8))
+            g.append(line([(cx - 5, -63), (cx, -58), (cx + 5, -63)], 3, "#3a9a4a"))
+    elif name == "candy":  # 사탕 (포장, 폭 ≈ 150)
+        g.append(shape("M-32,0 L-72,-28 L-72,28 Z", "#9fd8ff", 5))
+        g.append(shape("M32,0 L72,-28 L72,28 Z", "#9fd8ff", 5))
+        g.append(blob(0, 0, 36, 32, "#ff9fc0", 5, 12))
+        g.append(shape("M-18,-18 C0,-6 -6,10 14,20", "none", 5, "white"))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
