@@ -602,6 +602,11 @@ def icon(name, x, y, s=1.0, **_):
         g.append(shape("M32,0 L72,-28 L72,28 Z", "#9fd8ff", 5))
         g.append(blob(0, 0, 36, 32, "#ff9fc0", 5, 12))
         g.append(shape("M-18,-18 C0,-6 -6,10 14,20", "none", 5, "white"))
+    elif name == "nametag":  # 'HELLO 내 이름은' 이름표 스티커 (폭 ≈ 170, 높이 ≈ 120, 중심 기준)
+        g.append(wrect(-85, -60, 170, 120, "white", 5))
+        g.append(wrect(-85, -60, 170, 42, "#ff7a7a", 5))
+        g.append(text(0, -30, "HELLO", 28, fill="white"))
+        g.append(text(0, 26, "???", 40))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
