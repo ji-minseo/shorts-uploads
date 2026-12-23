@@ -607,6 +607,26 @@ def icon(name, x, y, s=1.0, **_):
         g.append(wrect(-85, -60, 170, 42, "#ff7a7a", 5))
         g.append(text(0, -30, "HELLO", 28, fill="white"))
         g.append(text(0, 26, "???", 40))
+    elif name == "playlist":  # '나중에 볼 영상' 보관함 (폭 ≈ 220, 높이 ≈ 260, 중심 기준). text=빨간 배지 숫자
+        g.append(wrect(-110, -130, 220, 260, "white", 5))
+        g.append(wrect(-110, -130, 220, 52, "#ff7a7a", 5))
+        g.append(text(0, -95, "나중에 볼 영상", 26, fill="white"))
+        for i in range(3):
+            ry = -40 + i * 62
+            g.append(wrect(-92, ry - 22, 74, 46, "#bfe3ff", 4))
+            g.append(shape(f"M-62,{ry-11} L-62,{ry+11} L-42,{ry} Z", "white", 3))
+            g.append(line([(-5, ry - 8), (85, ry - 8)], 5))
+            g.append(line([(-5, ry + 10), (55, ry + 10)], 4, "#999"))
+        if _.get("text"):
+            t = str(_["text"]); bw = max(70, 22 * len(t) + 30)
+            g.append(blob(110, -165, bw / 2, 30, "#e5383b", 5, 12))
+            g.append(text(110, -155, t, 28, fill="white"))
+    elif name == "play":  # 영상 썸네일 (폭 ≈ 170, 높이 ≈ 115, 중심 기준). text=썸네일 아래 제목
+        g.append(wrect(-85, -58, 170, 116, "#4a4a5a", 5))
+        g.append(blob(0, 0, 30, 30, "#7fe0c4", 4, 10))
+        g.append(shape("M-9,-14 L-9,14 L15,0 Z", "white", 3))
+        if _.get("text"):
+            g.append(text(0, 100, str(_["text"]), 30))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
@@ -686,7 +706,7 @@ def mini_alien(x, y, s=0.42, mood="calm"):
 
 ELEMS = {"alien": alien, "bed": bed, "bubble": lambda **k: bubble(k["x"], k["y"], k["w"], k["text"], k.get("tail"), k.get("kind", "speech"), k.get("size", 44)),
          "shout": lambda **k: shout(k["x"], k["y"], k["text"]), "zzz": lambda **k: zzz(k["x"], k["y"]),
-         "human": human, "icon": lambda **k: icon(k["name"], k["x"], k["y"], k.get("s", 1.0)),
+         "human": human, "icon": lambda **k: icon(k["name"], k["x"], k["y"], k.get("s", 1.0), text=k.get("text")),
          "brain": lambda **k: brain(k["x"], k["y"], k.get("r", 100), k.get("face", "calm")),
          "arrow": lambda **k: arrow(k["x1"], k["y1"], k["x2"], k["y2"]),
          "box": lambda **k: labelbox(k["x"], k["y"], k["w"], k["h"], k.get("text", ""), k.get("fill", "white"), k.get("size", 32)),
