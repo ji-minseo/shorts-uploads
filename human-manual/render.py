@@ -627,6 +627,20 @@ def icon(name, x, y, s=1.0, **_):
         g.append(shape("M-9,-14 L-9,14 L15,0 Z", "white", 3))
         if _.get("text"):
             g.append(text(0, 100, str(_["text"]), 30))
+    elif name == "frontdoor":  # 닫힌 현관문 + 도어락 (폭 ≈ 200, 높이 ≈ 420, 중심 기준). text=문 위 작은 글씨
+        g.append(wrect(-100, -210, 200, 420, "#8fb8de", 5))
+        g.append(wrect(-72, -180, 144, 150, "none", 4))
+        g.append(wrect(-72, 0, 144, 180, "none", 4))
+        g.append(wrect(42, -40, 40, 70, "#555", 4))
+        g.append(blob(62, -18, 8, 8, "#7fe0c4", 0, 8, .5))
+        g.append(line([(50, 6), (74, 6)], 4, "white"))
+        g.append(line([(48, 50), (82, 50)], 9))
+        if _.get("text"):
+            g.append(text(0, -95, str(_["text"]), 46))
+    elif name == "key":  # 열쇠 (폭 ≈ 150, 높이 ≈ 60, 중심 기준)
+        g.append(blob(-45, 0, 30, 30, "#ffd45c", 5, 12))
+        g.append(blob(-45, 0, 10, 10, "white", 4, 8))
+        g.append(shape("M-15,-8 L70,-8 L70,8 L58,8 L58,22 L46,22 L46,8 L34,8 L34,18 L22,18 L22,8 L-15,8 Z", "#ffd45c", 5))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
