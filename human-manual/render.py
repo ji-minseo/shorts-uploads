@@ -641,6 +641,25 @@ def icon(name, x, y, s=1.0, **_):
         g.append(blob(-45, 0, 30, 30, "#ffd45c", 5, 12))
         g.append(blob(-45, 0, 10, 10, "white", 4, 8))
         g.append(shape("M-15,-8 L70,-8 L70,8 L58,8 L58,22 L46,22 L46,8 L34,8 L34,18 L22,18 L22,8 L-15,8 Z", "#ffd45c", 5))
+    elif name == "shop":  # 줄무늬 차양 가게 (폭 ≈ 320, 높이 ≈ 370, 중심 기준). text=간판 글씨
+        g.append(wrect(-150, -100, 300, 270, "#fff4dc", 5))
+        g.append(wrect(-130, -70, 75, 65, "#bfe3ff", 4)); g.append(wrect(55, -70, 75, 65, "#bfe3ff", 4))
+        g.append(wrect(-42, 15, 84, 155, "#c9a27a", 5)); g.append(blob(28, 95, 6, 6, INK, 0, 6, .5))
+        for i in range(6):
+            sx = -165 + i * 55
+            col = "#ff8a8a" if i % 2 == 0 else "white"
+            g.append(shape(f"M{sx},-150 L{sx+55},-150 L{sx+55},-115 Q{sx+27},-85 {sx},-115 Z", col, 5))
+        g.append(wrect(-115, -215, 230, 58, "#ffd45c", 5))
+        if _.get("text"):
+            g.append(text(0, -175, str(_["text"]), 32))
+    elif name == "queue":  # 뒷모습 행인 줄 (n명, 간격 75, 높이 ≈ 200, 중심 기준)
+        n = int(_.get("n", 5)); cols = ["#b9b9cc", "#cdbfa8", "#a9c4cf", "#cfb0bc", "#b8cfae"]
+        x0 = -75 * (n - 1) / 2
+        for i in range(n):
+            cx = x0 + i * 75; col = cols[i % len(cols)]
+            g.append(line([(cx - 14, 60), (cx - 16, 100)], 9)); g.append(line([(cx + 14, 60), (cx + 16, 100)], 9))
+            g.append(shape(wpath([(cx - 30, -25), (cx + 30, -25), (cx + 34, 65), (cx - 34, 65)], True, 1.5), col, 5))
+            g.append(blob(cx, -58, 28, 30, "#4a4040" if i % 2 == 0 else "#6b5a4a", 5, 10))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
@@ -720,7 +739,7 @@ def mini_alien(x, y, s=0.42, mood="calm"):
 
 ELEMS = {"alien": alien, "bed": bed, "bubble": lambda **k: bubble(k["x"], k["y"], k["w"], k["text"], k.get("tail"), k.get("kind", "speech"), k.get("size", 44)),
          "shout": lambda **k: shout(k["x"], k["y"], k["text"]), "zzz": lambda **k: zzz(k["x"], k["y"]),
-         "human": human, "icon": lambda **k: icon(k["name"], k["x"], k["y"], k.get("s", 1.0), text=k.get("text")),
+         "human": human, "icon": lambda **k: icon(k["name"], k["x"], k["y"], k.get("s", 1.0), text=k.get("text"), n=k.get("n", 5)),
          "brain": lambda **k: brain(k["x"], k["y"], k.get("r", 100), k.get("face", "calm")),
          "arrow": lambda **k: arrow(k["x1"], k["y1"], k["x2"], k["y2"]),
          "box": lambda **k: labelbox(k["x"], k["y"], k["w"], k["h"], k.get("text", ""), k.get("fill", "white"), k.get("size", 32)),
