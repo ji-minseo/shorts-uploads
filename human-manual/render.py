@@ -660,6 +660,16 @@ def icon(name, x, y, s=1.0, **_):
             g.append(line([(cx - 14, 60), (cx - 16, 100)], 9)); g.append(line([(cx + 14, 60), (cx + 16, 100)], 9))
             g.append(shape(wpath([(cx - 30, -25), (cx + 30, -25), (cx + 34, 65), (cx - 34, 65)], True, 1.5), col, 5))
             g.append(blob(cx, -58, 28, 30, "#4a4040" if i % 2 == 0 else "#6b5a4a", 5, 10))
+    elif name == "dumbbell":  # 아령 (폭 ≈ 200, 높이 ≈ 90, 중심 기준)
+        g.append(wrect(-60, -10, 120, 20, "#999", 4))
+        for sx in (-1, 1):
+            g.append(wrect(sx * 60 - 15, -45, 30, 90, "#5a5a6a", 5))
+            g.append(wrect(sx * 88 - 10, -32, 20, 64, "#5a5a6a", 5))
+    elif name == "gymcard":  # 헬스장 회원권 카드 (폭 ≈ 220, 높이 ≈ 140, 중심 기준). text=카드 아래 줄 글씨
+        g.append(wrect(-110, -70, 220, 140, "#7fe0c4", 5))
+        g.append(wrect(-110, -70, 220, 42, "#ff9f6e", 5))
+        g.append(text(0, -38, "GYM 회원권", 28, fill="white"))
+        g.append(text(0, 30, str(_.get("text") or "12개월"), 40))
     elif name == "anger":  # 빡침 마크(💢)
         for a in (45, 135, 225, 315):
             a1, a2, ra = math.radians(a - 33), math.radians(a + 33), math.radians(a)
